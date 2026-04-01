@@ -3,6 +3,7 @@ import clsx from "clsx";
 import { languages } from "./components/languages";
 import { getFarewellText, getRandomWord } from "./components/utils";
 import Confetti from "react-confetti";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 
 function App() {
   // State values
@@ -117,6 +118,7 @@ function App() {
   return (
     <main>
       {gameWon && <Confetti recycle={false} numberOfPieces={1000} />}
+      <SpeedInsights />
       <header>
         <h1>Assembly: Endgame</h1>
         <p>
